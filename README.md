@@ -18,3 +18,8 @@ $$Beta(\alpha_i + \text{reward}, \beta_i + (1 - \text{reward}))$$
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
+2. Run Pipeline
+   ```bash
+   python -m bandit_optimize
+   ```
